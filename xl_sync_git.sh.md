@@ -1,5 +1,3 @@
-# xl_sync_git.sh
-
 ## Rationale
 
 Currently having too much repo, I wanted them to be updated using less time as much as possible.
